@@ -46,7 +46,7 @@
     "style-loader": "^0.20.3",
     "time-grunt": "^2.0.0",
     "url-loader": "^1.0.1",
-    "webpack": "^3.5.1",
+    "webpack": "^5.113.0",
     "webpack-dev-server": "^2.7.1"
   }
 }
